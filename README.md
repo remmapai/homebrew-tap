@@ -9,11 +9,18 @@ brew tap remmapai/tap
 brew install remmapai/tap/remmap-check
 ```
 
+Homebrew 7 and newer ask you to trust third-party taps before installing from them. If Homebrew reports that the tap is untrusted, trust it once and install again:
+
+```bash
+brew trust remmapai/tap
+```
+
 Or install a formula directly without tapping first:
 
 ```bash
 brew install remmapai/tap/remmap-threats
 brew install remmapai/tap/remmap-mcp-conformance
+brew install remmapai/tap/remmap-llms-lint
 ```
 
 ## Formulae
@@ -23,6 +30,7 @@ brew install remmapai/tap/remmap-mcp-conformance
 | [`remmap-check`](Formula/remmap-check.rb) | `remmap-check` | Audit, fix and verify AI-agent readiness for websites, APIs, MCP servers, A2A agents and repos. | [PyPI: remmap-check](https://pypi.org/project/remmap-check/) |
 | [`remmap-threats`](Formula/remmap-threats.rb) | `remmap-threats` | Query the RemMap AI and MCP security threat feed (JSON, Atom, RSS, JSON Feed, STIX 2.1, OPML). | [PyPI: remmap-threats](https://pypi.org/project/remmap-threats/) |
 | [`remmap-mcp-conformance`](Formula/remmap-mcp-conformance.rb) | `remmap-mcp-conformance` | Test MCP servers (Streamable HTTP and stdio) for protocol conformance, schema validity and security headers. | [GitHub: remmap-mcp-conformance](https://github.com/remmapai/remmap-mcp-conformance) |
+| [`remmap-llms-lint`](Formula/remmap-llms-lint.rb) | `remmap-llms-lint` | Lint `llms.txt` and `llms-full.txt` files for structure, link health, token budgets and freshness. | [GitHub: remmap-llms-lint](https://github.com/remmapai/remmap-llms-lint) |
 
 Each formula installs a zero-dependency Python package into its own virtual environment. Homebrew provides the Python runtime.
 
