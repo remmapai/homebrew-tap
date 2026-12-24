@@ -3,8 +3,8 @@ class RemmapCrosswalk < Formula
 
   desc "Verified crosswalk and drift detector for AI and agent security frameworks"
   homepage "https://remmap.com/tools"
-  url "https://github.com/remmapai/remmap-crosswalk/archive/refs/tags/v0.1.1.tar.gz"
-  sha256 "2c758120a55ffdf0570948fdc1c03dec5122e6638895e43712a2bc84cbf80e75"
+  url "https://github.com/remmapai/remmap-crosswalk/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "18cae0f164da8afbf959a458a7f62606b55e919c8ef040a3a82344bd89173e68"
   license "MIT"
 
   depends_on "python@3.15"
@@ -14,7 +14,7 @@ class RemmapCrosswalk < Formula
   end
 
   test do
-    assert_match "remmap-crosswalk 0.1.1", shell_output("#{bin}/remmap-crosswalk --version")
+    assert_match "remmap-crosswalk 0.2.0", shell_output("#{bin}/remmap-crosswalk --version")
     assert_match "Stale MITRE ATLAS Identifiers Detected",
                  shell_output("#{bin}/remmap-crosswalk drift --format markdown")
   end
