@@ -1,0 +1,55 @@
+# RemMap Homebrew Tap
+
+Homebrew formulae for RemMap open-source command-line tools on macOS and Linux.
+
+## Install
+
+```bash
+brew tap remmapai/tap
+brew install remmapai/tap/remmap-check
+```
+
+Or install a formula directly without tapping first:
+
+```bash
+brew install remmapai/tap/remmap-threats
+brew install remmapai/tap/remmap-mcp-conformance
+```
+
+## Formulae
+
+| Formula | Command | What it does | Source |
+|---|---|---|---|
+| [`remmap-check`](Formula/remmap-check.rb) | `remmap-check` | Audit, fix and verify AI-agent readiness for websites, APIs, MCP servers, A2A agents and repos. | [PyPI: remmap-check](https://pypi.org/project/remmap-check/) |
+| [`remmap-threats`](Formula/remmap-threats.rb) | `remmap-threats` | Query the RemMap AI and MCP security threat feed (JSON, Atom, RSS, JSON Feed, STIX 2.1, OPML). | [PyPI: remmap-threats](https://pypi.org/project/remmap-threats/) |
+| [`remmap-mcp-conformance`](Formula/remmap-mcp-conformance.rb) | `remmap-mcp-conformance` | Test MCP servers (Streamable HTTP and stdio) for protocol conformance, schema validity and security headers. | [GitHub: remmap-mcp-conformance](https://github.com/remmapai/remmap-mcp-conformance) |
+
+Each formula installs a zero-dependency Python package into its own virtual environment. Homebrew provides the Python runtime.
+
+## Upgrade and uninstall
+
+```bash
+brew update
+brew upgrade remmap-check
+brew uninstall remmap-check
+brew untap remmapai/tap
+```
+
+## Other install options
+
+- Python: `pip install remmap-check` or `uvx remmap-check --help` ([PyPI](https://pypi.org/project/remmap-check/))
+- Node.js: `npx @remmap/check` ([npm](https://www.npmjs.com/package/@remmap/check))
+
+## Development
+
+```bash
+ruby -c Formula/*.rb
+python3 scripts/verify_tarballs.py
+brew style Formula/*.rb
+```
+
+Learn more at [remmap.com](https://remmap.com) and [remmap.com/tools](https://remmap.com/tools).
+
+## License
+
+MIT. See [LICENSE](LICENSE).
