@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   formulas:
-    runs-on: macos-latest
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - name: Ruby syntax check
