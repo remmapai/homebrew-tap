@@ -21,6 +21,7 @@ Or install a formula directly without tapping first:
 brew install remmapai/tap/remmap-threats
 brew install remmapai/tap/remmap-mcp-conformance
 brew install remmapai/tap/remmap-llms-lint
+brew install remmapai/tap/remmap-xmcp-header-guard
 ```
 
 ## Formulae
@@ -31,6 +32,7 @@ brew install remmapai/tap/remmap-llms-lint
 | [`remmap-threats`](Formula/remmap-threats.rb) | `remmap-threats` | Query the RemMap AI and MCP security threat feed (JSON, Atom, RSS, JSON Feed, STIX 2.1, OPML). | [PyPI: remmap-threats](https://pypi.org/project/remmap-threats/) |
 | [`remmap-mcp-conformance`](Formula/remmap-mcp-conformance.rb) | `remmap-mcp-conformance` | Test MCP servers (Streamable HTTP and stdio) for protocol conformance, schema validity and security headers. | [GitHub: remmap-mcp-conformance](https://github.com/remmapai/remmap-mcp-conformance) |
 | [`remmap-llms-lint`](Formula/remmap-llms-lint.rb) | `remmap-llms-lint` | Lint `llms.txt` and `llms-full.txt` files for structure, link health, token budgets and freshness. | [GitHub: remmap-llms-lint](https://github.com/remmapai/remmap-llms-lint) |
+| [`remmap-xmcp-header-guard`](Formula/remmap-xmcp-header-guard.rb) | `remmap-xmcp-header-guard` | Audit MCP HTTP & gateway headers for X-Mesh-Mcp-Tool spoofing, Origin/DNS-rebinding, CORS, Host, and session hygiene. | [GitHub: remmap-xmcp-header-guard](https://github.com/remmapai/remmap-xmcp-header-guard) |
 
 Each formula installs a zero-dependency Python package into its own virtual environment. Homebrew provides the Python runtime.
 
