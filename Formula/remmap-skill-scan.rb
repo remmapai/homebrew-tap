@@ -1,7 +1,7 @@
 class RemmapSkillScan < Formula
   include Language::Python::Virtualenv
 
-  desc "Offline zero-dependency static security scanner for AI agent skills, instruction files, and MCP configs"
+  desc "Offline security scanner for AI agent skills, instructions, and MCP configs"
   homepage "https://github.com/remmapai/remmap-skill-scan"
   url "https://github.com/remmapai/remmap-skill-scan/archive/refs/tags/v0.2.0.tar.gz"
   sha256 "3e2170467cf867518f331e202893fd16f1f91253ccfbf5ab154b68a4dfd8c2b8"
