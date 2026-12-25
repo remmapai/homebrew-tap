@@ -3,8 +3,8 @@ class RemmapSkillScan < Formula
 
   desc "Offline zero-dependency static security scanner for AI agent skills, instruction files, and MCP configs"
   homepage "https://github.com/remmapai/remmap-skill-scan"
-  url "https://github.com/remmapai/remmap-skill-scan/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "5fe08a21ccc82ee336636db5d84974dcfe56945dc5b96e9ef90a65621cbc25b4"
+  url "https://github.com/remmapai/remmap-skill-scan/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "3e2170467cf867518f331e202893fd16f1f91253ccfbf5ab154b68a4dfd8c2b8"
   license "MIT"
 
   depends_on "python@3.15"
@@ -14,6 +14,6 @@ class RemmapSkillScan < Formula
   end
 
   test do
-    assert_match "remmap-skill-scan 0.1.0", shell_output("#{bin}/remmap-skill-scan --version")
+    assert_match "remmap-skill-scan 0.2.0", shell_output("#{bin}/remmap-skill-scan --version")
   end
 end
