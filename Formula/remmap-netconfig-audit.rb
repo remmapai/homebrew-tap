@@ -1,7 +1,7 @@
 class RemmapNetconfigAudit < Formula
   include Language::Python::Virtualenv
 
-  desc "Offline router, switch, OSPF, and BGP config auditor for Cisco, Junos, Arista, and FRR"
+  desc "Offline network config auditor for Cisco, Junos, Arista, and FRR"
   homepage "https://github.com/remmapai/remmap-netconfig-audit"
   url "https://github.com/remmapai/remmap-netconfig-audit/archive/refs/tags/v0.1.1.tar.gz"
   sha256 "43276ec6d283b9278d195077edd59672b831190064416c71846096ead1b0bfd5"
