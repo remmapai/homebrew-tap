@@ -3,8 +3,8 @@ class Remmap < Formula
 
   desc "Unified offline AI, MCP, agentic, ML model, and Snowflake security CLI"
   homepage "https://github.com/remmapai/remmap"
-  url "https://github.com/remmapai/remmap/archive/refs/tags/v0.8.0.tar.gz"
-  sha256 "1e1083cd42af596a3924f58a09aca6dff4a88c7f60f78b8f13ee5c993293fc23"
+  url "https://github.com/remmapai/remmap/archive/refs/tags/v0.9.0.tar.gz"
+  sha256 "65fb58484161e995b7f2b6612f16a99de1a61a7e11b5af41f8a17652ff69ec88"
   license "MIT"
 
   depends_on "python@3.15"
