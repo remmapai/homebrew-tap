@@ -6,7 +6,7 @@ Homebrew formulae for RemMap open-source command-line tools on macOS and Linux.
 
 ```bash
 brew tap remmapai/tap
-brew install remmapai/tap/remmap-check
+brew install remmapai/tap/remmap
 ```
 
 Homebrew 7 and newer ask you to trust third-party taps before installing from them. If Homebrew reports that the tap is untrusted, trust it once and install again:
@@ -18,6 +18,7 @@ brew trust remmapai/tap
 Or install a formula directly without tapping first:
 
 ```bash
+brew install remmapai/tap/remmap
 brew install remmapai/tap/remmap-threats
 brew install remmapai/tap/remmap-mcp-conformance
 brew install remmapai/tap/remmap-llms-lint
@@ -29,6 +30,7 @@ brew install remmapai/tap/remmap-crosswalk
 
 | Formula | Command | What it does | Source |
 |---|---|---|---|
+| [`remmap`](Formula/remmap.rb) | `remmap` | Unified AI, MCP, agentic, ML model, and Snowflake security CLI and MCP server, with SARIF 2.1.0 and OCSF 1.3.0 output. | [PyPI: remmap](https://pypi.org/project/remmap/) |
 | [`remmap-check`](Formula/remmap-check.rb) | `remmap-check` | Audit, fix and verify AI-agent readiness for websites, APIs, MCP servers, A2A agents and repos. | [PyPI: remmap-check](https://pypi.org/project/remmap-check/) |
 | [`remmap-threats`](Formula/remmap-threats.rb) | `remmap-threats` | Query the RemMap AI and MCP security threat feed (JSON, Atom, RSS, JSON Feed, STIX 2.1, OPML). | [PyPI: remmap-threats](https://pypi.org/project/remmap-threats/) |
 | [`remmap-mcp-conformance`](Formula/remmap-mcp-conformance.rb) | `remmap-mcp-conformance` | Test MCP servers (Streamable HTTP and stdio) for protocol conformance, schema validity and security headers. | [GitHub: remmap-mcp-conformance](https://github.com/remmapai/remmap-mcp-conformance) |
@@ -49,7 +51,7 @@ brew untap remmapai/tap
 
 ## Other install options
 
-- Python: `pip install remmap-check` or `uvx remmap-check --help` ([PyPI](https://pypi.org/project/remmap-check/))
+- Python: `uvx remmap doctor`, `pip install remmap` ([PyPI](https://pypi.org/project/remmap/)), or `pip install remmap-check` ([PyPI](https://pypi.org/project/remmap-check/))
 - Node.js: `npx @remmap/check` ([npm](https://www.npmjs.com/package/@remmap/check))
 
 ## Development
