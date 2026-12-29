@@ -14,7 +14,7 @@ class Remmap < Formula
   end
 
   test do
-    assert_match "remmap 0.20.0", shell_output("#{bin}/remmap --version")
+    assert_match "remmap #{version}", shell_output("#{bin}/remmap --version")
     assert_match "INF002", shell_output("#{bin}/remmap rules")
   end
 end
