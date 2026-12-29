@@ -3,8 +3,8 @@ class Remmap < Formula
 
   desc "Unified offline AI, MCP, agentic, ML model, and Snowflake security CLI"
   homepage "https://github.com/remmapai/remmap"
-  url "https://github.com/remmapai/remmap/archive/refs/tags/v0.15.1.tar.gz"
-  sha256 "c38eb398f79d8055dd89f4f242cde699e22ccb66d9b67b3dae9e5f6d306740df"
+  url "https://github.com/remmapai/remmap/archive/refs/tags/v0.15.2.tar.gz"
+  sha256 "afd4c91c303bf147502342e49fe2c915c04ce7ab6541dd39db03ed6107fff18f"
   license "MIT"
 
   depends_on "python@3.15"
@@ -14,7 +14,7 @@ class Remmap < Formula
   end
 
   test do
-    assert_match "remmap 0.15.1", shell_output("#{bin}/remmap --version")
+    assert_match "remmap 0.15.2", shell_output("#{bin}/remmap --version")
     assert_match "INF002", shell_output("#{bin}/remmap rules")
   end
 end
