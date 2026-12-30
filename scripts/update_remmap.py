@@ -71,7 +71,7 @@ def verify(text: str, version: str, sha: str) -> None:
         raise SystemExit("refused: updated formula URL does not match the release")
     if f'  sha256 "{sha}"' not in text:
         raise SystemExit("refused: updated formula sha256 does not match the download")
-    if f'assert_match "remmap {version}"' not in text and "assert_match \"remmap " in text:
+    if f'assert_match "remmap {version}"' not in text and 'assert_match "remmap #{version}"' not in text and "assert_match \"remmap " in text:
         raise SystemExit("refused: formula test still expects the old version")
     if current_version(text) != version:
         raise SystemExit("refused: updated formula version does not match the release")
@@ -90,7 +90,7 @@ def main() -> int:
     sha = hashlib.sha256(data).hexdigest()
     if new == old:
         m = re.search(r'^  sha256 "([0-9a-f]{64})"$', text, re.M)
-        if m and m.group(1) == sha and f'assert_match "remmap {old}"' in text:
+        if m and m.group(1) == sha and (f'assert_match "remmap {old}"' in text or 'assert_match "remmap #{version}"' in text):
             print(f"unchanged: formula already at {old} with matching sha256")
             return 0
         # Same version but the recorded hash or test string drifted: repair it.
